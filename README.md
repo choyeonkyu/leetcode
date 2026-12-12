@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2422-merge-operations-to-turn-array-into-a-palindrome](https://github.com/choyeonkyu/leetcode/tree/main/2422-merge-operations-to-turn-array-into-a-palindrome/) | Medium |
 | [2519-count-the-number-of-k-big-indices](https://github.com/choyeonkyu/leetcode/tree/main/2519-count-the-number-of-k-big-indices/) | Hard |
 | [2534-time-taken-to-cross-the-door](https://github.com/choyeonkyu/leetcode/tree/master/2534-time-taken-to-cross-the-door) |
+| [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/choyeonkyu/leetcode/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
