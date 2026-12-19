@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1071-greatest-common-divisor-of-strings](https://github.com/choyeonkyu/leetcode/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1137-n-th-tribonacci-number](https://github.com/choyeonkyu/leetcode/tree/main/1137-n-th-tribonacci-number/) | Easy |
 | [1492-the-kth-factor-of-n](https://github.com/choyeonkyu/leetcode/tree/master/1492-the-kth-factor-of-n) |
+| [3360-stone-removal-game](https://github.com/choyeonkyu/leetcode/tree/main/3360-stone-removal-game/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -548,6 +549,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2352-equal-row-and-column-pairs](https://github.com/choyeonkyu/leetcode/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/choyeonkyu/leetcode/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2534-time-taken-to-cross-the-door](https://github.com/choyeonkyu/leetcode/tree/master/2534-time-taken-to-cross-the-door) |
+| [3360-stone-removal-game](https://github.com/choyeonkyu/leetcode/tree/main/3360-stone-removal-game/) | Easy |
 ## Data Stream
 | Problem Name | Difficulty |
 | ------- | ------- |
