@@ -120,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/choyeonkyu/leetcode/tree/main/0509-fibonacci-number/) | Easy |
 | [1071-greatest-common-divisor-of-strings](https://github.com/choyeonkyu/leetcode/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1137-n-th-tribonacci-number](https://github.com/choyeonkyu/leetcode/tree/main/1137-n-th-tribonacci-number/) | Easy |
+| [1201-ugly-number-iii](https://github.com/choyeonkyu/leetcode/tree/main/1201-ugly-number-iii/) | Medium |
 | [1492-the-kth-factor-of-n](https://github.com/choyeonkyu/leetcode/tree/master/1492-the-kth-factor-of-n) |
 | [3360-stone-removal-game](https://github.com/choyeonkyu/leetcode/tree/main/3360-stone-removal-game/) | Easy |
 ## Binary Search
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0374-guess-number-higher-or-lower](https://github.com/choyeonkyu/leetcode/tree/master/0374-guess-number-higher-or-lower) |
 | [0875-koko-eating-bananas](https://github.com/choyeonkyu/leetcode/tree/main/0875-koko-eating-bananas/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/choyeonkyu/leetcode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [1201-ugly-number-iii](https://github.com/choyeonkyu/leetcode/tree/main/1201-ugly-number-iii/) | Medium |
 | [2519-count-the-number-of-k-big-indices](https://github.com/choyeonkyu/leetcode/tree/main/2519-count-the-number-of-k-big-indices/) | Hard |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -570,6 +572,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0204-count-primes](https://github.com/choyeonkyu/leetcode/tree/main/0204-count-primes/) | Medium |
+| [1201-ugly-number-iii](https://github.com/choyeonkyu/leetcode/tree/main/1201-ugly-number-iii/) | Medium |
 | [1492-the-kth-factor-of-n](https://github.com/choyeonkyu/leetcode/tree/master/1492-the-kth-factor-of-n) |
 ## Prime Factorization
 | Problem Name | Difficulty |
@@ -635,4 +638,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0204-count-primes](https://github.com/choyeonkyu/leetcode/tree/main/0204-count-primes/) | Medium |
+## Combinatorics
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/choyeonkyu/leetcode/tree/main/1201-ugly-number-iii/) | Medium |
+## Least Common Multiple
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/choyeonkyu/leetcode/tree/main/1201-ugly-number-iii/) | Medium |
+## Euclidean Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/choyeonkyu/leetcode/tree/main/1201-ugly-number-iii/) | Medium |
+## Greatest Common Divisor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/choyeonkyu/leetcode/tree/main/1201-ugly-number-iii/) | Medium |
+## Inclusion-Exclusion Principle
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/choyeonkyu/leetcode/tree/main/1201-ugly-number-iii/) | Medium |
 <!---LeetCode Topics End-->
