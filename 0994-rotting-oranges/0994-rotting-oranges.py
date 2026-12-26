@@ -17,7 +17,6 @@ class Solution:
                     if 0 <= x+dx < M and 0 <= y+dy < N and grid[x+dx][y+dy] == 1:
                         rot.append([x+dx, y+dy])
                         grid[x+dx][y+dy] = 2
-        print(answer, grid)
         for i in range(M):
             for j in range(N):
                 if grid[i][j] == 1:
