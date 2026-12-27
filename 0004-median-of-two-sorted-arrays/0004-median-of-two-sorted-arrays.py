@@ -1,40 +1,26 @@
-class Solution(object):
-    def findMedianSortedArrays(self, nums1, nums2):
-        """
-        :type nums1: List[int]
-        :type nums2: List[int]
-        :rtype: float
-        """
-        import heapq
-        nums = nums1+nums2
-        heapify(nums)
-        if (len(nums1)+len(nums2)) % 2:
-            length = (len(nums1)+len(nums2)) // 2
-            for i in range(length):
-                heapq.heappop(nums)
-            return heapq.heappop(nums)
+class Solution:
+    def findMedianSortedArrays(self, nums1: list[int], nums2: list[int]) -> float:
+        L = (len(nums1) + len(nums2))//2
+        self.a, self.b = nums1, nums2
+        if (len(nums1) + len(nums2)) % 2:
+            return self.solve(0, len(nums1)-1, 0, len(nums2)-1, L)
         else:
-            length = (len(nums1)+len(nums2)) // 2
-            length -= 1
-            for i in range(length):
-                heapq.heappop(nums)
-            temp1 = heapq.heappop(nums)
-            temp2 = heapq.heappop(nums)
-            return (temp1 + temp2)/2.0
-        # if (len(nums1)+len(nums2)) % 2:
-        #     length = (len(nums1)+len(nums2)) // 2
-        # else:
-        #     length = (len(nums1)+len(nums2)) // 2
-        #     length -= 1
-        # idx1, idx2 = 0, 0
-        # for i in range(length):
-        #     if nums1[idx1] < nums2[idx2] and idx1 < len(nums1)-1:
-        #         idx1 += 1
-        #     elif nums1[idx1] >= nums2[idx2] and idx2 < len(nums2)-1:
-        #         idx2 += 1
-        #     elif nums1[idx1] < nums2[idx2] and idx1 == len(nums1)-1:
-        #         idx2 += 1
-        #     elif nums1[idx1] >= nums2[idx2] and idx2 == len(nums2)-1:
-        #         idx1 += 1
-        # return idx1, idx2
-            
+            return  (self.solve(0, len(nums1)-1, 0, len(nums2)-1, L) + self.solve(0, len(nums1)-1, 0, len(nums2)-1, L-1))/2.0
+        
+    def solve(self, a_start, a_end, b_start, b_end, k):
+        if a_start > a_end:
+            return self.b[k - a_start]
+        if b_start > b_end:
+            return self.a[k - b_start]
+        ia, ib = (a_end + a_start)//2, (b_end + b_start)//2 # 2, 1 // 만약 k=4면
+        ma, mb = self.a[ia], self.b[ib]
+        if ia + ib < k:
+            if ma < mb:
+                return self.solve(ia+1, a_end, b_start, b_end, k)
+            else:
+                return self.solve(a_start, a_end, ib+1, b_end, k)
+        else:
+            if ma < mb:
+                return self.solve(a_start, a_end, b_start, ib-1, k)
+            else:
+                return self.solve(a_start, ia-1, b_start, b_end, k)
