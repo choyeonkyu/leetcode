@@ -5,8 +5,11 @@ class Solution(object):
         :rtype: bool
         """
         x = str(x)
-        reversed_x = x[::-1]
-        if x == reversed_x:
-            return True
-        else:
-            return False
+        l, r = 0, len(x)-1
+        while l < r:
+            if x[l] == x[r]:
+                l += 1
+                r -= 1
+            else:
+                return False
+        return True
