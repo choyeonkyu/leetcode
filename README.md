@@ -237,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/choyeonkyu/leetcode/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
 | [1657-determine-if-two-strings-are-close](https://github.com/choyeonkyu/leetcode/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
 | [1768-merge-strings-alternately](https://github.com/choyeonkyu/leetcode/tree/master/1768-merge-strings-alternately) |
+| [2337-move-pieces-to-obtain-a-string](https://github.com/choyeonkyu/leetcode/tree/main/2337-move-pieces-to-obtain-a-string/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/choyeonkyu/leetcode/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2405-optimal-partition-of-string](https://github.com/choyeonkyu/leetcode/tree/master/2405-optimal-partition-of-string) |
 ## Divide and Conquer
@@ -435,6 +436,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1768-merge-strings-alternately](https://github.com/choyeonkyu/leetcode/tree/master/1768-merge-strings-alternately) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/choyeonkyu/leetcode/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/choyeonkyu/leetcode/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
+| [2337-move-pieces-to-obtain-a-string](https://github.com/choyeonkyu/leetcode/tree/main/2337-move-pieces-to-obtain-a-string/) | Medium |
 | [2422-merge-operations-to-turn-array-into-a-palindrome](https://github.com/choyeonkyu/leetcode/tree/main/2422-merge-operations-to-turn-array-into-a-palindrome/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
