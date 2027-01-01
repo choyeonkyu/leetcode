@@ -232,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0394-decode-string](https://github.com/choyeonkyu/leetcode/tree/main/0394-decode-string/) | Medium |
 | [0443-string-compression](https://github.com/choyeonkyu/leetcode/tree/main/0443-string-compression/) | Medium |
 | [0767-reorganize-string](https://github.com/choyeonkyu/leetcode/tree/main/0767-reorganize-string/) | Medium |
+| [0777-swap-adjacent-in-lr-string](https://github.com/choyeonkyu/leetcode/tree/master/0777-swap-adjacent-in-lr-string) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/choyeonkyu/leetcode/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/choyeonkyu/leetcode/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
 | [1657-determine-if-two-strings-are-close](https://github.com/choyeonkyu/leetcode/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
@@ -429,6 +430,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/choyeonkyu/leetcode/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/choyeonkyu/leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0443-string-compression](https://github.com/choyeonkyu/leetcode/tree/main/0443-string-compression/) | Medium |
+| [0777-swap-adjacent-in-lr-string](https://github.com/choyeonkyu/leetcode/tree/master/0777-swap-adjacent-in-lr-string) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/choyeonkyu/leetcode/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
 | [1768-merge-strings-alternately](https://github.com/choyeonkyu/leetcode/tree/master/1768-merge-strings-alternately) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/choyeonkyu/leetcode/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
