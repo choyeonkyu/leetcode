@@ -1,12 +1,12 @@
-class Solution(object):
-    def moveZeroes(self, nums):
+class Solution:
+    def moveZeroes(self, nums: list[int]) -> None:
         """
-        :type nums: List[int]
-        :rtype: None Do not return anything, modify nums in-place instead.
+        Do not return anything, modify nums in-place instead.
         """
-        write = 0
-        for read in range(len(nums)):
+        write, read = 0, 0
+        while read < len(nums):
             if nums[read] != 0:
-                nums[read], nums[write] = nums[write], nums[read]
+                nums[write], nums[read] = nums[read], nums[write]
                 write += 1
-        return nums
+            read += 1
+    
