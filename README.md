@@ -132,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1137-n-th-tribonacci-number](https://github.com/choyeonkyu/leetcode/tree/main/1137-n-th-tribonacci-number/) | Easy |
 | [1201-ugly-number-iii](https://github.com/choyeonkyu/leetcode/tree/main/1201-ugly-number-iii/) | Medium |
 | [1492-the-kth-factor-of-n](https://github.com/choyeonkyu/leetcode/tree/master/1492-the-kth-factor-of-n) |
+| [2235-add-two-integers](https://github.com/choyeonkyu/leetcode/tree/main/2235-add-two-integers/) | Easy |
 | [3360-stone-removal-game](https://github.com/choyeonkyu/leetcode/tree/main/3360-stone-removal-game/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
