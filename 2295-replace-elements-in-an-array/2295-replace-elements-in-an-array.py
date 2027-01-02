@@ -6,8 +6,7 @@ class Solution:
             idx[val] = i
         for x, y in operations:
             i = idx[x]
-            nums.insert(i, y)
-            nums.pop(i+1)
+            nums[i] = y
             del idx[x]
             idx[y] = i
         return nums
